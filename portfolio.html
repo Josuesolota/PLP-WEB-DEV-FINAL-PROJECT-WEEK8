@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Jotech Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-mode">
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo-light.svg" alt="Jotech Studio Logo" class="logo-light">
+                <img src="images/logo-dark.svg" alt="Jotech Studio Logo" class="logo-dark">
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+            <button class="menu-toggle" aria-label="Open Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="portfolio-hero">
+            <div class="container">
+                <h1>Our Projects</h1>
+                <p>Discover the quality and innovation of our work.</p>
+            </div>
+        </section>
+
+        <section class="portfolio-grid container">
+            <div class="project-card">
+                <img src="images/fashion.jpeg" alt="Project 1: Fashion E-commerce">
+                <div class="project-info">
+                    <h3>Fashion E-commerce</h3>
+                    <p>Development of a modern and responsive online sales platform.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/finance.jpeg" alt="Project 2: Finance App">
+                <div class="project-info">
+                    <h3>Finance App</h3>
+                    <p>Mobile app with an intuitive design for personal finance management.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/news.jpeg" alt="Project 3: News Portal">
+                <div class="project-info">
+                    <h3>News Portal</h3>
+                    <p>High-performance website for a news portal with a CMS system.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/iot.jpeg" alt="Project 4: IoT System">
+                <div class="project-info">
+                    <h3>IoT System</h3>
+                    <p>Monitoring dashboard for IoT devices in a factory.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>Jotech Studio</h3>
+                    <p>Digital solutions that shape the future.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2023 Jotech Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
