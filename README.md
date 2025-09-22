@@ -17,7 +17,7 @@ This project was created as a final assignment to demonstrate proficiency in HTM
 
 ## 🌐 Live Website URL
 
-[Insert the live URL of your website after deployment on GitHub Pages, Netlify, or Vercel]
+[https://josuesolota.github.io/PLP-WEB-DEV-FINAL-PROJECT-WEEK8/] 
 
 ## 🛠️ Technologies Used
 
